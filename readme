@@ -1,0 +1,16 @@
+# ListsAPlenty
+
+ListsAPlenty is a list-management app for organizing items across multiple lists. Users can create lists, add items, mark them as complete, and sort items by name.
+
+## Features
+- Create and manage multiple lists.
+- Add items to lists and mark them as complete.
+- Completed items are crossed out and moved to the bottom of the list. They are retained and never deleted automatically.
+- Sort items by name.
+- Use a red, blue, and green (RGB) color palette.
+
+## Platforms
+A desktop application is planned, with a possible web version. A dedicated mobile app is also planned.
+
+## Syncing
+Cloud or cross-device syncing is not planned.
