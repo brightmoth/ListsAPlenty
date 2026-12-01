@@ -3,6 +3,8 @@
 # Defined Functions
 run_time = True
 user_greeting = "Hello Welcome to ListsAPlenty"
+# Write new lists to list and edit the list that has been selected in the lists folder
+list_location = Lists
 
 
 def what_method():
