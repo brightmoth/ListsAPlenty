@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ListsAPlenty</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>ListsAPlenty</h1>
+        <p class="browser-note">Lists are stored only in this browser.</p>
+      </header>
+
+      <section class="panel" id="list-panel">
+        <h2>Lists</h2>
+        <form id="create-list-form" class="row-form">
+          <label class="sr-only" for="list-name">List name</label>
+          <input id="list-name" name="name" maxlength="100" placeholder="New list name" required>
+          <button type="submit">Create</button>
+        </form>
+        <ul id="list-list" class="list-list"></ul>
+      </section>
+
+      <section class="panel" id="item-panel" hidden>
+        <div class="panel-heading">
+          <h2 id="active-list-name"></h2>
+          <button id="remove-list" class="danger" type="button">Remove list</button>
+        </div>
+
+        <form id="add-item-form" class="row-form">
+          <label class="sr-only" for="item-name">Item name</label>
+          <input id="item-name" name="name" maxlength="300" placeholder="New item" required>
+          <button type="submit">Add</button>
+        </form>
+
+        <div class="item-actions">
+          <button id="sort-items" type="button">Sort by name</button>
+        </div>
+
+        <ul id="item-list" class="item-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
